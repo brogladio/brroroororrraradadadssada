@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GhostCheats — FiveM, Fortnite Cheats & Spoofers</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://cdn.sell.app/embed/style.css" rel="stylesheet" />
+</head>
+<body>
+  <div class="noise"></div>
+
+  <header class="header">
+    <a href="#" class="logo">
+      
+      <span class="logo-text">GhostCheats</span>
+    </a>
+    <nav class="nav">
+      <a href="#cheats">Cheats</a>
+      <a href="keys.html">Keys</a>
+      <a href="https://discord.gg/rmY3u5bA2Y" target="_blank" rel="noopener noreferrer">Support</a>
+    </nav>
+    <div class="header-actions">
+      <button type="button" class="btn-icon" id="searchBtn" aria-label="Search">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      </button>
+      <button type="button" class="btn-cart" id="cartBtn" aria-label="Cart">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <div class="success-banner" id="successBanner" role="alert" aria-live="polite" hidden>
+    <div class="success-banner-inner">
+      <h2>Payment received</h2>
+      <p class="success-banner-text" id="successBannerText">Your order is complete.</p>
+      <p class="success-banner-dl">Get your download: join our Discord for instant access and support.</p>
+      <a href="https://discord.gg/rmY3u5bA2Y" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Open Discord</a>
+      <button type="button" class="success-banner-close" id="successBannerClose" aria-label="Close">✕</button>
+    </div>
+  </div>
+
+  <main>
+    <section class="hero">
+      <div class="hero-bg">
+        <div class="hero-gradient"></div>
+        <div class="hero-mesh"></div>
+      </div>
+      <div class="hero-content">
+        <p class="hero-label">Undetected 2026</p>
+        <h1 class="hero-title">Rage FiveM & Fortnite.</h1>
+        <p class="hero-desc">Aimbot, ESP, Wallhack, Triggerbot. HWID/Kernel Spoofers. Lifetime keys, instant dl, 100% undetected.</p>
+        <a href="#cheats" class="btn btn-primary">Buy Cheats Now</a>
+      </div>
+      <div class="hero-scroll">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <section class="filters" id="cheats">
+      <div class="container">
+        <div class="filter-pills">
+          <button type="button" class="pill active" data-category="all">All</button>
+          <button type="button" class="pill" data-category="fivem">FiveM</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="catalog">
+      <div class="container">
+        <div class="catalog-grid" id="catalogGrid"></div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="container">
+        <div class="cta-card">
+          <h2>Never get banned.</h2>
+          <p>Get HWID spoofer updates, cheat bypasses & new drops first. No bullshit spam.</p>
+          <form class="newsletter" id="newsletterForm">
+            <input type="email" placeholder="your@email.com" required />
+            <button type="submit" class="btn btn-primary">Get Updates</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+    <div class="cart-backdrop" id="cartBackdrop"></div>
+    <div class="cart-panel">
+      <div class="cart-header">
+        <h2>Your Cart</h2>
+        <button type="button" class="btn-close" id="cartClose" aria-label="Close cart">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="cart-items" id="cartItems"></div>
+      <div class="cart-footer">
+        <div class="cart-total">
+          <span>Total</span>
+          <span class="cart-total-value" id="cartTotal">$0.00</span>
+        </div>
+        <button
+          type="button"
+          class="btn btn-primary btn-full"
+          id="checkoutBtn"
+          data-sell-store="74802"
+          data-sell-product="352940"
+          data-sell-theme=""
+          data-sell-darkmode="true"
+        >
+          Buy Now
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">GhostCheats</div>
+        <div class="footer-links">
+          <a href="https://discord.gg/rmY3u5bA2Y" target="_blank" rel="noopener noreferrer">Discord Support</a>
+          <a href="https://discord.gg/rmY3u5bA2Y" target="_blank" rel="noopener noreferrer">Refunds (24h)</a>
+          <a href="#">Cheat Status</a>
+          <a href="#">Reviews</a>
+        </div>
+        <p class="footer-copy">© 2025 GhostCheats. FiveM, Fortnite cheats & spoofers. Undetected or free resupply.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="key-pool.js"></script>
+  <script src="script.js"></script>
+  <script src="https://cdn.sell.app/embed/script.js" type="module"></script>
+</body>
+</html>
